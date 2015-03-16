@@ -6,8 +6,9 @@ i.e. TextForSubsection
 
 ### Pseudo-code: A blank line, followed by some blankspace > 5.
 
-### Enumerate: -" "? text
-                   text
+### Enumerate:
+ -" "? text
+       text
 
 Can be nested
 
