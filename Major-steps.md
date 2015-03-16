@@ -1,6 +1,6 @@
-## Sections: defined by 72 dashes.
+### Sections: defined by 72 dashes.
 
-## Subsections: defined by some text with the same number of dashes directly underneath.
+### Subsections: defined by some text with the same number of dashes directly underneath.
 i.e. TextForSubsection
      -----------------
 
