@@ -4,13 +4,13 @@
 i.e. TextForSubsection
      -----------------
 
-## Pseudo-code: A blank line, followed by some blankspace > 5.
+### Pseudo-code: A blank line, followed by some blankspace > 5.
 
-## Enumerate: -" "? text
+### Enumerate: -" "? text
                    text
 
 Can be nested
 
-## Descriptions
+### Descriptions
 
-## Math characters
+### Math characters
